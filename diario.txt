@@ -1,0 +1,11 @@
+# Git & Github
+
+Hoje aprendi sobre o Git, um sistema de controle de versão que me permite gerenciar e acompanhar mudanças em projetos de software.
+
+Com o Git, posso criar repositórios, fazer commits para registrar alterações, e usar branches para trabalhar em 
+diferentes funcionalidades sem afetar o código principal. 
+
+Também aprendi a usar comandos como `git clone`, `git pull`, e `git push` para interagir com repositórios remotos, 
+facilitando a colaboração com outros desenvolvedores. 
+
+Além disso, compreendi a importância de mensagens de commit claras e a prática de realizar commits frequentes para manter um histórico de alterações organizado.
